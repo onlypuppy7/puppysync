@@ -28,4 +28,6 @@ This is where you set backup paths, settings, and manual backups/dry runs.
 
 <img src="./image-1.png" alt="image-1" width="30%">
 
-The service runs the scheduled syncs. Keep this running.
+The service runs the scheduled syncs. Keep this running if you want automated backups:
+
+`npm run service`
