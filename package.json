@@ -1,0 +1,16 @@
+{
+    "name": "puppysync",
+    "author": "onlypuppy7",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "start": "node src/index.js",
+        "service": "node src/service_perp.js"
+    },
+    "dependencies": {
+        "@inquirer/prompts": "^7.10.1",
+        "puppyconfig": "^1.0.1",
+        "puppylog": "^1.1.0",
+        "puppyperpetual": "^1.0.6"
+    }
+}
