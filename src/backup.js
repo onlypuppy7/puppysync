@@ -2,6 +2,7 @@ import path from 'path';
 import { CancelToken, ExecutionManager } from './execution.js';
 import { config } from './config.js';
 import log from 'puppylog';
+import { UI } from './ui.js';
 
 // ================= Backup =================
 export class RsyncArgs {
